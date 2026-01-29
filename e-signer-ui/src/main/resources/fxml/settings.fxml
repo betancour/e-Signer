@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<!-- 
+    Application settings/preferences view template.
+    Controllers: SettingsController
+    Description: Configuration dialog for application preferences, token settings, PDF options, and UI customization.
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.company.esigner.ui.controller.SettingsController">
+    <!-- This is a placeholder FXML structure.
+         Complete implementation will include tabs for different settings categories, checkboxes, sliders, etc. -->
+</VBox>

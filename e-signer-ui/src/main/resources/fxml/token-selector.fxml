@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<!-- 
+    Token selection dialog template.
+    Controllers: TokenSelectorController
+    Description: Dialog for selecting a PKCS#11 token/smart card and entering PIN.
+                 Displays available tokens, allows selection, and PIN entry with retry logic.
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.company.esigner.ui.controller.TokenSelectorController">
+    <!-- This is a placeholder FXML structure.
+         Complete implementation will include token list, PIN input field, confirm button, etc. -->
+</VBox>

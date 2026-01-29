@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<!-- 
+    Batch signing progress and status view template.
+    Controllers: BatchSigningController
+    Description: Real-time progress tracking for batch document signing operations.
+                 Displays document queue, current operation status, success/failure counts, and logs.
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.company.esigner.ui.controller.BatchSigningController">
+    <!-- This is a placeholder FXML structure.
+         Complete implementation will include progress bar, document table, status messages, log view, etc. -->
+</VBox>

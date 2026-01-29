@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<!-- 
+    PDF preview and signature placement view template.
+    Controllers: PreviewController
+    Description: Displays PDF content preview and allows visual signature placement.
+                 Shows page navigation, zoom controls, and drag-to-position signature preview.
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.company.esigner.ui.controller.PreviewController">
+    <!-- This is a placeholder FXML structure.
+         Complete implementation will include PDF rendering, page controls, signature placement area, etc. -->
+</VBox>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuItem?>
+
+<!-- 
+    Main application window template.
+    Controllers: MainWindowController
+    Description: Root container for the entire e-Signer UI application.
+                 Contains menu bar, document workspace, and status bar.
+-->
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.company.esigner.ui.controller.MainWindowController">
+    <!-- This is a placeholder FXML structure. 
+         Complete implementation will include menu bar, center pane, status bar, etc. -->
+</BorderPane>

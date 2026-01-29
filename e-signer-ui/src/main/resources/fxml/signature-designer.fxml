@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<!-- 
+    Signature designer view template.
+    Controllers: SignatureDesignerController
+    Description: SVG-based signature editor allowing users to create, import, or customize visible signatures.
+                 Includes drawing tools, pre-designed templates, and SVG import functionality.
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.company.esigner.ui.controller.SignatureDesignerController">
+    <!-- This is a placeholder FXML structure.
+         Complete implementation will include canvas, drawing tools, color picker, size controls, etc. -->
+</VBox>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<!-- 
+    Document selection view template.
+    Controllers: DocumentSelectorController
+    Description: File browser and document list for selecting one or multiple PDFs to sign.
+                 Supports drag-and-drop, recent files, and batch document queuing.
+-->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.company.esigner.ui.controller.DocumentSelectorController">
+    <!-- This is a placeholder FXML structure.
+         Complete implementation will include file tree, document list, add/remove buttons, etc. -->
+</VBox>
